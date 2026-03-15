@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Economics Revision</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Economics Revision</h1>
+    <div class="access-toggle">
+      <label>
+        <input type="checkbox" id="paid-toggle"> Paid Version (£5/month) - Unlimited Essays & 2500+ Flashcards
+      </label>
+    </div>
+    <div class="tabs">
+      <button class="tab-button active" data-tab="essay">Mark Essay</button>
+      <button class="tab-button" data-tab="flashcards">Flashcards</button>
+    </div>
+    <div id="essay-tab" class="tab-content">
+      <p>Paste your A-Level Economics essay below and click "Mark Essay" to get feedback.</p>
+      <p id="essay-limit">Essays marked this week: <span id="essay-count">0</span>/2 (Free) or Unlimited (Paid)</p>
+      <textarea id="essay-text" placeholder="Enter your essay here..."></textarea>
+      <button id="mark-button">Mark Essay</button>
+      <div id="results" class="results hidden">
+        <h2>Results</h2>
+        <p id="grade"></p>
+        <ul id="feedback"></ul>
+      </div>
+    </div>
+    <div id="flashcards-tab" class="tab-content hidden">
+      <p>Review flashcards to revise key concepts.</p>
+      <p id="flashcard-limit">Flashcards available: <span id="flashcard-count">100</span> (Free) or 2500+ (Paid)</p>
+      <div id="flashcard-display">
+        <div id="flashcard-card" class="flashcard">
+          <div id="flashcard-question">Click "Next" to start</div>
+          <button id="flip-button">Flip</button>
+        </div>
+        <button id="next-button">Next</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
