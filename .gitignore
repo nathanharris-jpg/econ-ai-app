@@ -64,6 +64,10 @@ Thumbs.db
 *.tmp
 *.temp
 
+# Installer files
+*.msi
+*.exe
+
 # Build outputs
 dist/
 build/
